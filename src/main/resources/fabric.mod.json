@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "gazyava-client",
+  "version": "${version}",
+  "name": "Gazyava Client",
+  "description": "A beautiful Minecraft client with custom GUI, shaders and animations",
+  "authors": [
+    "UliopdgqAI"
+  ],
+  "contact": {
+    "homepage": "https://github.com/UliopdgqAI/Gazyava-Client",
+    "sources": "https://github.com/UliopdgqAI/Gazyava-Client"
+  },
+  "license": "MIT",
+  "icon": "assets/gazyava-client/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.gazyava.GazyavaClient"
+    ]
+  },
+  "mixins": [
+    "gazyava-client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "fabric": "*",
+    "minecraft": "1.21.1"
+  }
+}
